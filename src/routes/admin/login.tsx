@@ -48,7 +48,7 @@ function AdminLogin() {
         >
           CONTINUE WITH AUTH0
         </button>
-        
+        <a
           href="/"
           className="mt-8 inline-block text-xs tracking-[0.15em] text-[oklch(0.97_0.012_88_/_0.4)] transition-colors hover:text-[oklch(0.97_0.012_88_/_0.8)]"
         >
