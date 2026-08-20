@@ -64,11 +64,19 @@ export function SiteFooter() {
           </div>
         </div>
 
-        <p className="mt-14 border-t border-[oklch(0.93_0.035_80_/_0.18)] pt-6 text-xs leading-relaxed text-[oklch(0.97_0.012_88_/_0.55)]">
-          Rates, offers and availability shown on this site are demonstration data for
-          layout purposes and are not published Don Lonur prices. Photography is
-          illustrative coastal imagery unless stated otherwise.
-        </p>
+        <div className="mt-14 flex flex-col gap-4 border-t border-[oklch(0.93_0.035_80_/_0.18)] pt-6 sm:flex-row sm:items-end sm:justify-between">
+          <p className="text-xs leading-relaxed text-[oklch(0.97_0.012_88_/_0.55)]">
+            Rates, offers and availability shown on this site are demonstration data for
+            layout purposes and are not published Don Lonur prices. Photography is
+            illustrative coastal imagery unless stated otherwise.
+          </p>
+          <Link
+            to="/admin/login"
+            className="shrink-0 text-xs tracking-[0.15em] text-[oklch(0.97_0.012_88_/_0.4)] transition-colors hover:text-[oklch(0.97_0.012_88_/_0.8)]"
+          >
+            ADMIN
+          </Link>
+        </div>
       </div>
     </footer>
   );
