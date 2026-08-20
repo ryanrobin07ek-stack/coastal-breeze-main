@@ -1,7 +1,6 @@
 import { createFileRoute, redirect } from "@tanstack/react-router";
 import { useState } from "react";
 import { adminListBookings, adminUpdateBookingStatus } from "@/lib/server/bookings.server";
-import { UnauthorizedError } from "@/lib/server/auth";
 import { formatPrice } from "@/lib/rooms";
 
 export const Route = createFileRoute("/admin/")({
@@ -10,7 +9,7 @@ export const Route = createFileRoute("/admin/")({
       const bookings = await adminListBookings({ data: { status: "all" } });
       return { bookings };
     } catch (err) {
-      if (err instanceof UnauthorizedError) {
+      if (err instanceof Error && err.name === "UnauthorizedError") {
         throw redirect({ to: "/admin/login" });
       }
       throw err;
