@@ -1,4 +1,4 @@
-mport { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useRef } from "react";
 import heroCoast from "@/assets/hero-coast.jpg";
 import coast1 from "@/assets/coast-1.jpg";
@@ -16,7 +16,7 @@ import { StayRail } from "@/components/StayRail";
 import { ExperienceSelector } from "@/components/ExperienceSelector";
 import { FoodRail } from "@/components/FoodRail";
 import { OffersRail, OfferDatePicker } from "@/components/Offers";
-import { GlowCard } from "@/components/GliowCard";
+import { GlowCard } from "@/components/GlowCard";
 import { usePrefersReducedMotion } from "@/lib/motion";
 
 export const Route = createFileRoute("/")({
