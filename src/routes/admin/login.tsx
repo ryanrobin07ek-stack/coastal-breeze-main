@@ -31,21 +31,29 @@ function buildAuthorizeUrl() {
 
 function AdminLogin() {
   return (
-    <div className="flex min-h-dvh items-center justify-center bg-background px-4">
-      <div className="max-w-sm text-center">
-        <p className="eyebrow">Admin</p>
-        <h1 className="mt-4 font-display text-3xl text-foreground">Sign in</h1>
-        <p className="mt-3 text-sm text-muted-foreground">
-          Manage rooms and bookings for Don Lonur.
+    <div className="relative flex min-h-dvh items-center justify-center overflow-hidden bg-deep px-4">
+      <div className="relative w-full max-w-sm text-center">
+        <p className="eyebrow text-[oklch(0.93_0.035_80_/_0.65)]">Don Lonur</p>
+        <h1 className="mt-4 font-display text-4xl leading-tight text-[oklch(0.97_0.012_88)]">
+          Admin sign in
+        </h1>
+        <p className="mt-3 text-sm leading-relaxed text-[oklch(0.97_0.012_88_/_0.65)]">
+          Manage rooms and bookings for the property.
         </p>
         <button
           onClick={() => {
             window.location.href = buildAuthorizeUrl();
           }}
-          className="mt-8 inline-flex rounded-full bg-accent px-6 py-3 text-[0.72rem] tracking-[0.2em] text-accent-foreground"
+          className="mt-10 inline-flex w-full items-center justify-center rounded-full bg-[var(--coral)] px-6 py-3.5 text-[0.72rem] font-medium tracking-[0.2em] text-[oklch(0.99_0.01_88)] transition-opacity hover:opacity-90"
         >
           CONTINUE WITH AUTH0
         </button>
+        
+          href="/"
+          className="mt-8 inline-block text-xs tracking-[0.15em] text-[oklch(0.97_0.012_88_/_0.4)] transition-colors hover:text-[oklch(0.97_0.012_88_/_0.8)]"
+        >
+          ← BACK TO SITE
+        </a>
       </div>
     </div>
   );
