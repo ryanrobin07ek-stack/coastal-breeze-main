@@ -46,8 +46,9 @@ const exchangeCode = createServerFn({ method: "POST" })
     });
 
     if (!tokenRes.ok) {
-      await logSecurityEvent({ eventType: "admin_login_failed", detail: { reason: "token_exchange" } });
-      throw new Error("Login failed.");
+      const errBody = await tokenRes.text();
+      await logSecurityEvent({ eventType: "admin_login_failed", detail: { reason: "token_exchange", body: errBody } });
+      throw new Error(`Login failed: token exchange - ${errBody}`);
     }
 
     const tokens = (await tokenRes.json()) as { id_token: string; access_token: string };
@@ -66,7 +67,7 @@ const exchangeCode = createServerFn({ method: "POST" })
       email = String(payload.email).toLowerCase();
     } catch (err) {
       await logSecurityEvent({ eventType: "admin_login_failed", detail: { reason: "token_verify_failed" } });
-      throw new Error("Login failed.");
+      throw new Error(`Login failed: token verify - ${err instanceof Error ? err.message : String(err)}`);
     }
 
     const sessionToken = await createSessionCookie(email);
