@@ -1,6 +1,6 @@
 import { createFileRoute, redirect } from "@tanstack/react-router";
 import { useState } from "react";
-import { adminListBookings, adminUpdateBookingStatus } from "@/lib/server/bookings.server";
+import { adminListBookings, adminUpdateBookingStatus } from "@/lib/backend/bookings.server";
 import { formatPrice } from "@/lib/rooms";
 
 export const Route = createFileRoute("/admin/")({

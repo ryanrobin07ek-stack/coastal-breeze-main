@@ -3,8 +3,8 @@ import { createServerFn } from "@tanstack/react-start";
 import { setCookie } from "@tanstack/react-start/server";
 import { jwtVerify, createRemoteJWKSet } from "jose";
 import { z } from "zod";
-import { logSecurityEvent } from "@/lib/server/security-log";
-import { createSessionCookie } from "@/lib/server/auth";
+import { logSecurityEvent } from "@/lib/backend/security-log";
+import { createSessionCookie } from "@/lib/backend/auth";
 
 /**
  * Exchanges the Auth0 authorization code for tokens, verifies the ID token's
