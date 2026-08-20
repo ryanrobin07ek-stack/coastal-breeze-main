@@ -71,7 +71,7 @@ export function SiteFooter() {
             illustrative coastal imagery unless stated otherwise.
           </p>
           <Link
-            to="/admin/login"
+            to="/admin"
             className="shrink-0 text-xs tracking-[0.15em] text-[oklch(0.97_0.012_88_/_0.4)] transition-colors hover:text-[oklch(0.97_0.012_88_/_0.8)]"
           >
             ADMIN
