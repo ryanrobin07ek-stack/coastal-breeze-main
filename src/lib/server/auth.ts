@@ -1,3 +1,6 @@
+import { UnauthorizedError } from "@/lib/errors";
+export { UnauthorizedError };
+
 import { getCookie } from "@tanstack/react-start/server";
 import { jwtVerify, SignJWT } from "jose";
 import { getSupabaseAdmin } from "./supabase";
@@ -18,12 +21,7 @@ import { logSecurityEvent } from "./security-log";
  * Generate one with: openssl rand -hex 32
  */
 
-export class UnauthorizedError extends Error {
-  constructor(message = "Not authorized") {
-    super(message);
-    this.name = "UnauthorizedError";
-  }
-}
+
 
 const SESSION_COOKIE_NAME = "luron_admin_session";
 
