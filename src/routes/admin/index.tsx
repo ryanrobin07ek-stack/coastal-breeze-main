@@ -1,5 +1,4 @@
-import { createFileRoute, redirect } from "@tanstack/react-router";
-import { useState } from "react";
+import { createFileRoute, redirect, useRouter } from "@tanstack/react-router";import { useState } from "react";
 import { adminListBookings, adminUpdateBookingStatus } from "@/lib/backend/bookings.server";
 import { formatPrice } from "@/lib/rooms";
 
@@ -20,7 +19,7 @@ export const Route = createFileRoute("/admin/")({
 
 function AdminDashboard() {
   const { bookings } = Route.useLoaderData();
-  const router = Route.useRouter();
+  const router = useRouter();
   const [pendingId, setPendingId] = useState<string | null>(null);
 
   async function setStatus(bookingId: string, status: "confirmed" | "cancelled") {
