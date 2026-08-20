@@ -1,0 +1,400 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * DON LONUR design system — bright coastal.
+ * warm white / sand / ocean blue / turquoise / coral / sunset / palm green.
+ */
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-sand: var(--sand);
+  --color-sand-deep: var(--sand-deep);
+  --color-ocean: var(--ocean);
+  --color-turquoise: var(--turquoise);
+  --color-coral: var(--coral);
+  --color-sunset: var(--sunset);
+  --color-palm: var(--palm);
+  --color-deep: var(--deep);
+  --color-lagoon: var(--lagoon);
+  --color-sky: var(--sky);
+  --color-reef: var(--reef);
+  --color-indigo: var(--indigo);
+  --font-display: "Fraunces", "Iowan Old Style", Georgia, serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-sidebar: var(--background);
+  --color-sidebar-foreground: var(--foreground);
+  --color-sidebar-primary: var(--primary);
+  --color-sidebar-primary-foreground: var(--primary-foreground);
+  --color-sidebar-accent: var(--accent);
+  --color-sidebar-accent-foreground: var(--accent-foreground);
+  --color-sidebar-border: var(--border);
+  --color-sidebar-ring: var(--ring);
+  --color-chart-1: var(--ocean);
+  --color-chart-2: var(--turquoise);
+  --color-chart-3: var(--coral);
+  --color-chart-4: var(--sunset);
+  --color-chart-5: var(--palm);
+}
+
+:root {
+  --radius: 0.25rem;
+
+  --background: oklch(0.985 0.014 88);
+  --foreground: oklch(0.29 0.055 240);
+
+  --card: oklch(0.995 0.008 90);
+  --card-foreground: oklch(0.29 0.055 240);
+  --popover: oklch(0.995 0.008 90);
+  --popover-foreground: oklch(0.29 0.055 240);
+
+  --primary: oklch(0.5 0.12 232);
+  --primary-foreground: oklch(0.985 0.014 88);
+
+  --secondary: oklch(0.93 0.032 82);
+  --secondary-foreground: oklch(0.32 0.05 240);
+
+  --muted: oklch(0.945 0.022 84);
+  --muted-foreground: oklch(0.5 0.03 240);
+
+  --accent: oklch(0.7 0.16 36);
+  --accent-foreground: oklch(0.99 0.01 88);
+
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(0.985 0.003 248);
+
+  --border: oklch(0.9 0.025 84);
+  --input: oklch(0.9 0.025 84);
+  --ring: oklch(0.62 0.1 220);
+
+  --sand: oklch(0.93 0.035 80);
+  --sand-deep: oklch(0.85 0.045 76);
+  --ocean: oklch(0.5 0.12 232);
+  --turquoise: oklch(0.76 0.11 191);
+  --coral: oklch(0.7 0.16 36);
+  --sunset: oklch(0.75 0.15 62);
+  --palm: oklch(0.52 0.09 152);
+  --deep: oklch(0.27 0.06 244);
+
+  --shadow-lift: 0 18px 50px -28px oklch(0.27 0.06 244 / 0.35);
+  --gradient-lagoon: linear-gradient(140deg, var(--turquoise), var(--ocean));
+  --gradient-sun: linear-gradient(120deg, var(--sunset), var(--coral));
+}
+
+/* ---------- blue family ---------- */
+:root {
+  --lagoon: oklch(0.72 0.13 210);
+  --sky: oklch(0.9 0.06 220);
+  --reef: oklch(0.58 0.14 240);
+  --indigo: oklch(0.42 0.13 262);
+
+  --gradient-sky: linear-gradient(160deg, oklch(0.96 0.03 220), oklch(0.88 0.07 205));
+  --gradient-reef: linear-gradient(125deg, var(--indigo), var(--reef) 45%, var(--turquoise));
+  --shadow-blue: 0 22px 60px -30px color-mix(in oklab, var(--reef) 60%, transparent);
+}
+
+.dark {
+  --lagoon: oklch(0.78 0.11 205);
+  --sky: oklch(0.4 0.07 225);
+  --reef: oklch(0.66 0.13 238);
+  --indigo: oklch(0.56 0.14 264);
+  --gradient-sky: linear-gradient(160deg, oklch(0.3 0.06 240), oklch(0.26 0.05 220));
+}
+
+.dark {
+  --background: oklch(0.24 0.05 244);
+  --foreground: oklch(0.97 0.012 88);
+  --card: oklch(0.28 0.05 244);
+  --card-foreground: oklch(0.97 0.012 88);
+  --popover: oklch(0.28 0.05 244);
+  --popover-foreground: oklch(0.97 0.012 88);
+  --primary: oklch(0.78 0.1 195);
+  --primary-foreground: oklch(0.24 0.05 244);
+  --secondary: oklch(0.33 0.05 244);
+  --secondary-foreground: oklch(0.97 0.012 88);
+  --muted: oklch(0.33 0.05 244);
+  --muted-foreground: oklch(0.78 0.03 220);
+  --accent: oklch(0.72 0.15 40);
+  --accent-foreground: oklch(0.24 0.05 244);
+  --border: oklch(1 0 0 / 14%);
+  --input: oklch(1 0 0 / 18%);
+  --ring: oklch(0.7 0.08 210);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+    font-optical-sizing: auto;
+    letter-spacing: -0.02em;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    background: var(--coral);
+    color: var(--primary-foreground);
+  }
+}
+
+/* ---------- utilities ---------- */
+
+@utility eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--muted-foreground);
+}
+
+@utility rule-line {
+  height: 1px;
+  background: linear-gradient(
+    to right,
+    color-mix(in oklab, var(--foreground) 25%, transparent),
+    transparent
+  );
+}
+
+@utility lagoon-text {
+  background: var(--gradient-lagoon);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@utility drag-rail {
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@utility no-tap-highlight {
+  -webkit-tap-highlight-color: transparent;
+}
+
+@utility reef-text {
+  background: var(--gradient-reef);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* hover-lift card with a blue wash that grows from where the pointer sits */
+@utility lift-card {
+  position: relative;
+  isolation: isolate;
+  transition:
+    transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.45s ease;
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    opacity: 0;
+    background: radial-gradient(
+      22rem circle at var(--px, 50%) var(--py, 0%),
+      color-mix(in oklab, var(--lagoon) 30%, transparent),
+      transparent 70%
+    );
+    transition: opacity 0.45s ease;
+  }
+  &:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-blue);
+    border-color: color-mix(in oklab, var(--reef) 45%, transparent);
+  }
+  &:hover::before {
+    opacity: 1;
+  }
+}
+
+/* light sweeps across the element on hover/focus */
+@utility sheen {
+  position: relative;
+  overflow: hidden;
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    transform: translateX(-120%) skewX(-18deg);
+    background: linear-gradient(
+      90deg,
+      transparent,
+      color-mix(in oklab, var(--sky) 70%, transparent),
+      transparent
+    );
+    transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  &:hover::after,
+  &:focus-visible::after {
+    transform: translateX(120%) skewX(-18deg);
+  }
+}
+
+/* link whose rule draws itself in reef blue */
+@utility link-draw {
+  position: relative;
+  &::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -0.45em;
+    height: 1px;
+    width: 100%;
+    background: var(--gradient-reef);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  &:hover::after,
+  &:focus-visible::after {
+    transform: scaleX(1);
+  }
+}
+
+@utility btn-reef {
+  background: var(--gradient-reef);
+  color: oklch(0.99 0.01 88);
+  background-size: 160% 160%;
+  background-position: 0% 50%;
+  transition:
+    background-position 0.7s ease,
+    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s ease;
+  &:hover {
+    background-position: 100% 50%;
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-blue);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lift-card,
+  .sheen::after,
+  .btn-reef,
+  .link-draw::after {
+    transition: none !important;
+  }
+}
+
+/* ---------- botanical breeze ---------- */
+/* --wind is set from scroll velocity (0 idle .. ~1.6 fast) */
+
+@keyframes stem-sway {
+  0%,
+  100% {
+    transform: rotate(calc(-1deg * var(--wind, 1)));
+  }
+  50% {
+    transform: rotate(calc(2.2deg * var(--wind, 1)));
+  }
+}
+
+@keyframes leaf-sway {
+  0%,
+  100% {
+    transform: rotate(calc(-3deg * var(--wind, 1)));
+  }
+  50% {
+    transform: rotate(calc(3.6deg * var(--wind, 1)));
+  }
+}
+
+@keyframes head-nod {
+  0%,
+  100% {
+    transform: rotate(calc(-2deg * var(--wind, 1))) translateY(0);
+  }
+  50% {
+    transform: rotate(calc(2.4deg * var(--wind, 1)))
+      translateY(calc(-1.5px * var(--wind, 1)));
+  }
+}
+
+@utility sway-stem {
+  animation: stem-sway var(--dur, 8s) ease-in-out var(--delay, 0s) infinite;
+  transform-box: fill-box;
+  transform-origin: bottom center;
+  will-change: transform;
+}
+
+@utility sway-leaf {
+  animation: leaf-sway var(--dur, 5.5s) ease-in-out var(--delay, 0s) infinite;
+  transform-box: fill-box;
+  transform-origin: var(--origin, 0% 100%);
+  will-change: transform;
+}
+
+@utility sway-head {
+  animation: head-nod var(--dur, 6.5s) ease-in-out var(--delay, 0s) infinite;
+  transform-box: fill-box;
+  transform-origin: center bottom;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sway-stem,
+  .sway-leaf,
+  .sway-head {
+    animation: none !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
